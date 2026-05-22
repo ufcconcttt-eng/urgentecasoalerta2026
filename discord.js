@@ -1,0 +1,1 @@
+const DISCORD_WEBHOOK_URL = 'https://discordapp.com/api/webhooks/1427328574490280020/dYhuZk7FAudNRIaoie9s1xfUhTT2u-W8U-eNteLIq0pFMK5VsveBeRxfO2nPmb7xUY0d';
